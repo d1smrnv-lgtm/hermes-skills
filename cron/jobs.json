@@ -23,24 +23,24 @@
       "schedule_display": "0 3 * * *",
       "repeat": {
         "times": null,
-        "completed": 7
+        "completed": 8
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-10T22:37:58.345604+03:00",
-      "next_run_at": "2026-11-19T03:00:00+03:00",
-      "last_run_at": "2026-11-17T06:36:04.297820+03:00",
-      "last_status": "error",
-      "last_error": "Script exited with code 128\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: fatal: unable to access 'https://github.com/d1smrnv-lgtm/hermes-skills.git/': Recv failure: Operation timed out\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ...",
+      "next_run_at": "2026-12-02T03:00:00+03:00",
+      "last_run_at": "2026-11-18T03:00:18.140131+03:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-11-17T06:36:04.297820+03:00",
         "detail": "Script exited with code 128\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: fatal: unable to access 'https://github.com/d1smrnv-lgtm/hermes-skills.git/': Recv failure: Operation timed out\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ..."
       },
-      "failure_streak": 1,
+      "failure_streak": 0,
       "deliver": "local",
       "origin": {
         "platform": "local",
@@ -53,16 +53,16 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-18T03:00:00+03:00",
-        "dispatched_at": "2026-11-18T03:00:14.357621+03:00",
-        "lateness_seconds": 14.4,
-        "kind": "on_time"
+        "scheduled_at": "2026-11-19T03:00:00+03:00",
+        "dispatched_at": "2026-12-01T20:43:57.107145+03:00",
+        "lateness_seconds": 1100637.1,
+        "kind": "catch_up"
       },
       "fire_claim": {
-        "at": "2026-11-18T03:00:14.407473+03:00",
-        "by": "MacBook-Air-Denis.local:1773:b1bf0b9631764889b7a57f35b9f5c14f"
+        "at": "2026-12-01T20:43:57.411999+03:00",
+        "by": "MacBook-Air-Denis.local:58815:dffb12ac42954928a0063cd7fb9ff1d3"
       }
     }
   ],
-  "updated_at": "2026-11-18T03:00:14.408237+03:00"
+  "updated_at": "2026-12-01T20:43:57.417784+03:00"
 }
