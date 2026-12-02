@@ -23,15 +23,15 @@
       "schedule_display": "0 3 * * *",
       "repeat": {
         "times": null,
-        "completed": 8
+        "completed": 9
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-10T22:37:58.345604+03:00",
-      "next_run_at": "2026-12-02T03:00:00+03:00",
-      "last_run_at": "2026-11-18T03:00:18.140131+03:00",
+      "next_run_at": "2026-12-03T03:00:00+03:00",
+      "last_run_at": "2026-12-01T20:44:02.705180+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -53,16 +53,16 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-19T03:00:00+03:00",
-        "dispatched_at": "2026-12-01T20:43:57.107145+03:00",
-        "lateness_seconds": 1100637.1,
-        "kind": "catch_up"
+        "scheduled_at": "2026-12-02T03:00:00+03:00",
+        "dispatched_at": "2026-12-02T03:46:29.470366+03:00",
+        "lateness_seconds": 2789.5,
+        "kind": "late"
       },
       "fire_claim": {
-        "at": "2026-12-01T20:43:57.411999+03:00",
-        "by": "MacBook-Air-Denis.local:58815:dffb12ac42954928a0063cd7fb9ff1d3"
+        "at": "2026-12-02T03:46:29.508963+03:00",
+        "by": "MacBook-Air-Denis.local:58815:bdaa1153c399457d9b1a496894e79e60"
       }
     }
   ],
-  "updated_at": "2026-12-01T20:43:57.417784+03:00"
+  "updated_at": "2026-12-02T03:46:29.509559+03:00"
 }
