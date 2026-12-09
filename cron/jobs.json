@@ -23,24 +23,24 @@
       "schedule_display": "0 3 * * *",
       "repeat": {
         "times": null,
-        "completed": 15
+        "completed": 16
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-10T22:37:58.345604+03:00",
-      "next_run_at": "2026-12-09T03:00:00+03:00",
-      "last_run_at": "2026-12-07T19:55:46.640958+03:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-10T03:00:00+03:00",
+      "last_run_at": "2026-12-08T08:13:18.587541+03:00",
+      "last_status": "error",
+      "last_error": "Script exited with code 1\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: To https://github.com/d1smrnv-lgtm/hermes-skills.git\n ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 29b35b6d9526aa66af782b1016c71035163a5b6d but expected ffe2b315c042b408a7703d0a34e6134137c32efd)\nerror: failed to push some refs to 'https://github.com/d1smrnv-lgtm/hermes-skills.git'\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ...",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-12-06T14:43:38.423046+03:00",
-        "detail": "Script exited with code 1\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: error: RPC failed; curl 56 Recv failure: Operation timed out\nsend-pack: unexpected disconnect while reading sideband packet\nfatal: the remote end hung up unexpectedly\nEverything up-to-date\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ..."
+        "at": "2026-12-08T08:13:18.587541+03:00",
+        "detail": "Script exited with code 1\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: To https://github.com/d1smrnv-lgtm/hermes-skills.git\n ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 29b35b6d9526aa66af782b1016c71035163a5b6d but expected ffe2b315c042b408a7703d0a34e6134137c32efd)\nerror: failed to push some refs to 'https://github.com/d1smrnv-lgtm/hermes-skills.git'\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ..."
       },
-      "failure_streak": 0,
+      "failure_streak": 1,
       "deliver": "local",
       "origin": {
         "platform": "local",
@@ -53,16 +53,16 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-08T03:00:00+03:00",
-        "dispatched_at": "2026-12-08T04:41:30.771655+03:00",
-        "lateness_seconds": 6090.8,
+        "scheduled_at": "2026-12-09T03:00:00+03:00",
+        "dispatched_at": "2026-12-09T03:07:17.333695+03:00",
+        "lateness_seconds": 437.3,
         "kind": "late"
       },
       "fire_claim": {
-        "at": "2026-12-08T04:41:30.815012+03:00",
-        "by": "MacBook-Air-Denis.local:25763:c3b2b4098ee143e9a7e67a2d61d16940"
+        "at": "2026-12-09T03:07:17.372686+03:00",
+        "by": "MacBook-Air-Denis.local:25763:b6ae610e698d4a05a726e5cf62e605f6"
       }
     }
   ],
-  "updated_at": "2026-12-08T04:41:30.815553+03:00"
+  "updated_at": "2026-12-09T03:07:17.373234+03:00"
 }
