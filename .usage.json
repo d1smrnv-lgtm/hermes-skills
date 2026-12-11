@@ -48,7 +48,7 @@
     "view_count": 1
   },
   "arduino-uno-projects": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T01:35:40.185701+00:00",
     "created_at": "2026-11-06T19:59:20.840446+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -59,7 +59,7 @@
     "patch_count": 2,
     "patch_generation": 2,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 9,
     "view_count": 9
   },
@@ -144,7 +144,7 @@
     "view_count": 1
   },
   "macos-disk-cleanup": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T01:35:40.208167+00:00",
     "created_at": "2026-11-05T19:30:43.715205+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -155,12 +155,12 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 0,
     "view_count": 0
   },
   "macos-sysadmin-tooling": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T01:35:40.228061+00:00",
     "created_at": "2026-11-05T19:35:11.008660+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -171,7 +171,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 2,
     "view_count": 2
   },
@@ -192,7 +192,7 @@
     "view_count": 1
   },
   "server-tunnel-setup": {
-    "archived_at": null,
+    "archived_at": "2026-12-10T01:35:40.252352+00:00",
     "created_at": "2026-11-04T09:51:45.445723+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -203,7 +203,7 @@
     "patch_count": 7,
     "patch_generation": 7,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 13,
     "view_count": 13
   },
