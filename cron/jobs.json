@@ -23,24 +23,24 @@
       "schedule_display": "0 3 * * *",
       "repeat": {
         "times": null,
-        "completed": 18
+        "completed": 19
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-10T22:37:58.345604+03:00",
-      "next_run_at": "2026-12-12T03:00:00+03:00",
-      "last_run_at": "2026-12-10T05:24:48.188014+03:00",
-      "last_status": "error",
-      "last_error": "Script exited with code 1\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills pull --ff-only\nstderr: fatal: unable to access 'https://github.com/d1smrnv-lgtm/hermes-skills.git/': Recv failure: Operation timed out",
+      "next_run_at": "2026-12-13T03:00:00+03:00",
+      "last_run_at": "2026-12-11T04:59:18.671808+03:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-12-10T05:24:48.188014+03:00",
         "detail": "Script exited with code 1\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills pull --ff-only\nstderr: fatal: unable to access 'https://github.com/d1smrnv-lgtm/hermes-skills.git/': Recv failure: Operation timed out"
       },
-      "failure_streak": 1,
+      "failure_streak": 0,
       "deliver": "local",
       "origin": {
         "platform": "local",
@@ -53,16 +53,16 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T03:00:00+03:00",
-        "dispatched_at": "2026-12-11T04:59:15.427641+03:00",
-        "lateness_seconds": 7155.4,
-        "kind": "late"
+        "scheduled_at": "2026-12-12T03:00:00+03:00",
+        "dispatched_at": "2026-12-12T05:38:25.021940+03:00",
+        "lateness_seconds": 9505.0,
+        "kind": "catch_up"
       },
       "fire_claim": {
-        "at": "2026-12-11T04:59:15.472034+03:00",
-        "by": "MacBook-Air-Denis.local:25763:b10e04c17e5c46b3986938dd2fcad475"
+        "at": "2026-12-12T05:38:25.061621+03:00",
+        "by": "MacBook-Air-Denis.local:25763:683231eea4564322bc139dbb6112f905"
       }
     }
   ],
-  "updated_at": "2026-12-11T04:59:15.472572+03:00"
+  "updated_at": "2026-12-12T05:38:25.062065+03:00"
 }
