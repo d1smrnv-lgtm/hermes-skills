@@ -23,24 +23,24 @@
       "schedule_display": "0 3 * * *",
       "repeat": {
         "times": null,
-        "completed": 20
+        "completed": 21
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-10T22:37:58.345604+03:00",
-      "next_run_at": "2026-12-14T03:00:00+03:00",
-      "last_run_at": "2026-12-12T09:16:19.588596+03:00",
-      "last_status": "error",
-      "last_error": "Script exited with code 1\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: To https://github.com/d1smrnv-lgtm/hermes-skills.git\n ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at aa5f6cc3c52ab25a28455ce99211eedf19dd67b5 but expected 7925b8e1ea12a431d370369fd32bf1f1d8dfa513)\nerror: failed to push some refs to 'https://github.com/d1smrnv-lgtm/hermes-skills.git'\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ...",
+      "next_run_at": "2026-12-15T03:00:00+03:00",
+      "last_run_at": "2026-12-13T03:00:31.892881+03:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-12-12T09:16:19.588596+03:00",
         "detail": "Script exited with code 1\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: To https://github.com/d1smrnv-lgtm/hermes-skills.git\n ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at aa5f6cc3c52ab25a28455ce99211eedf19dd67b5 but expected 7925b8e1ea12a431d370369fd32bf1f1d8dfa513)\nerror: failed to push some refs to 'https://github.com/d1smrnv-lgtm/hermes-skills.git'\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ..."
       },
-      "failure_streak": 1,
+      "failure_streak": 0,
       "deliver": "local",
       "origin": {
         "platform": "local",
@@ -53,16 +53,16 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T03:00:00+03:00",
-        "dispatched_at": "2026-12-13T03:00:27.859102+03:00",
-        "lateness_seconds": 27.9,
+        "scheduled_at": "2026-12-14T03:00:00+03:00",
+        "dispatched_at": "2026-12-14T03:00:14.699362+03:00",
+        "lateness_seconds": 14.7,
         "kind": "on_time"
       },
       "fire_claim": {
-        "at": "2026-12-13T03:00:27.894818+03:00",
-        "by": "MacBook-Air-Denis.local:25763:354e1469385b4eeaa0120a0f2db6ed24"
+        "at": "2026-12-14T03:00:14.740994+03:00",
+        "by": "MacBook-Air-Denis.local:25763:d711b99796a14655830e9acf603da006"
       }
     }
   ],
-  "updated_at": "2026-12-13T03:00:27.895079+03:00"
+  "updated_at": "2026-12-14T03:00:14.741530+03:00"
 }
