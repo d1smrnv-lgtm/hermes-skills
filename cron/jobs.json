@@ -23,24 +23,24 @@
       "schedule_display": "0 3 * * *",
       "repeat": {
         "times": null,
-        "completed": 28
+        "completed": 29
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-10T22:37:58.345604+03:00",
-      "next_run_at": "2026-12-22T03:00:00+03:00",
-      "last_run_at": "2026-12-20T21:55:48.078236+03:00",
+      "next_run_at": "2026-12-23T03:00:00+03:00",
+      "last_run_at": "2026-12-21T04:43:40.564661+03:00",
       "last_status": "error",
-      "last_error": "Script exited with code 1\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: To https://github.com/d1smrnv-lgtm/hermes-skills.git\n ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at ed57b8cb6553f281d1b7de5be7a70945693b58f7 but expected 93406cc13837fa0f9dbcda7d5e7bd53eec9e5672)\nerror: failed to push some refs to 'https://github.com/d1smrnv-lgtm/hermes-skills.git'\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ...",
+      "last_error": "Script exited with code 128\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: fatal: unable to access 'https://github.com/d1smrnv-lgtm/hermes-skills.git/': Failed to connect to github.com port 443 after 900678 ms: Timeout was reached\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ...",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-12-20T21:55:48.078236+03:00",
-        "detail": "Script exited with code 1\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: To https://github.com/d1smrnv-lgtm/hermes-skills.git\n ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at ed57b8cb6553f281d1b7de5be7a70945693b58f7 but expected 93406cc13837fa0f9dbcda7d5e7bd53eec9e5672)\nerror: failed to push some refs to 'https://github.com/d1smrnv-lgtm/hermes-skills.git'\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ..."
+        "at": "2026-12-21T04:43:40.564661+03:00",
+        "detail": "Script exited with code 128\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: fatal: unable to access 'https://github.com/d1smrnv-lgtm/hermes-skills.git/': Failed to connect to github.com port 443 after 900678 ms: Timeout was reached\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ..."
       },
-      "failure_streak": 2,
+      "failure_streak": 3,
       "deliver": "local",
       "origin": {
         "platform": "local",
@@ -53,16 +53,16 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-21T03:00:00+03:00",
-        "dispatched_at": "2026-12-21T04:28:38.695900+03:00",
-        "lateness_seconds": 5318.7,
+        "scheduled_at": "2026-12-22T03:00:00+03:00",
+        "dispatched_at": "2026-12-22T04:22:26.203278+03:00",
+        "lateness_seconds": 4946.2,
         "kind": "late"
       },
       "fire_claim": {
-        "at": "2026-12-21T04:28:38.738891+03:00",
-        "by": "MacBook-Air-Denis.local:25763:85207142336f40759de1fe9182d88c8a"
+        "at": "2026-12-22T04:22:26.246326+03:00",
+        "by": "MacBook-Air-Denis.local:25763:24a010cb0d69476dba67459d2835b8de"
       }
     }
   ],
-  "updated_at": "2026-12-21T04:28:38.739417+03:00"
+  "updated_at": "2026-12-22T04:22:26.246844+03:00"
 }
