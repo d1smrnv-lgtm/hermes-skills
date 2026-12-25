@@ -23,24 +23,24 @@
       "schedule_display": "0 3 * * *",
       "repeat": {
         "times": null,
-        "completed": 29
+        "completed": 31
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-10T22:37:58.345604+03:00",
-      "next_run_at": "2026-12-23T03:00:00+03:00",
-      "last_run_at": "2026-12-21T04:43:40.564661+03:00",
+      "next_run_at": "2026-12-26T03:00:00+03:00",
+      "last_run_at": "2026-12-24T04:25:23.478817+03:00",
       "last_status": "error",
-      "last_error": "Script exited with code 128\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: fatal: unable to access 'https://github.com/d1smrnv-lgtm/hermes-skills.git/': Failed to connect to github.com port 443 after 900678 ms: Timeout was reached\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ...",
+      "last_error": "Script exited with code 1\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills pull --ff-only\nstderr: fatal: unable to access 'https://github.com/d1smrnv-lgtm/hermes-skills.git/': Recv failure: Operation timed out",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-12-21T04:43:40.564661+03:00",
-        "detail": "Script exited with code 128\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills push\nstderr: fatal: unable to access 'https://github.com/d1smrnv-lgtm/hermes-skills.git/': Failed to connect to github.com port 443 after 900678 ms: Timeout was reached\nstdout:\n[2/4] копирую скиллы в репозиторий ...\n[3/4] копирую память в репозиторий ...\n[4/4] копирую cron/jobs.json в репозиторий ..."
+        "at": "2026-12-24T04:25:23.478817+03:00",
+        "detail": "Script exited with code 1\nstderr:\nошибка: git -C /Users/dns/.hermes/sync/hermes-skills pull --ff-only\nstderr: fatal: unable to access 'https://github.com/d1smrnv-lgtm/hermes-skills.git/': Recv failure: Operation timed out"
       },
-      "failure_streak": 3,
+      "failure_streak": 1,
       "deliver": "local",
       "origin": {
         "platform": "local",
@@ -53,16 +53,16 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-22T03:00:00+03:00",
-        "dispatched_at": "2026-12-22T04:22:26.203278+03:00",
-        "lateness_seconds": 4946.2,
-        "kind": "late"
+        "scheduled_at": "2026-12-25T03:00:00+03:00",
+        "dispatched_at": "2026-12-25T03:00:23.363544+03:00",
+        "lateness_seconds": 23.4,
+        "kind": "on_time"
       },
       "fire_claim": {
-        "at": "2026-12-22T04:22:26.246326+03:00",
-        "by": "MacBook-Air-Denis.local:25763:24a010cb0d69476dba67459d2835b8de"
+        "at": "2026-12-25T03:00:23.400261+03:00",
+        "by": "MacBook-Air-Denis.local:25763:5f2e40a7b2674b36a7a6c2f7c76c534c"
       }
     }
   ],
-  "updated_at": "2026-12-22T04:22:26.246844+03:00"
+  "updated_at": "2026-12-25T03:00:23.400811+03:00"
 }
